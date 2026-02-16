@@ -1,0 +1,15 @@
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\bin\Debug\net10.0\lab 6 opam #2.exe
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\bin\Debug\net10.0\lab 6 opam #2.deps.json
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\bin\Debug\net10.0\lab 6 opam #2.runtimeconfig.json
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\bin\Debug\net10.0\lab 6 opam #2.dll
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\bin\Debug\net10.0\lab 6 opam #2.pdb
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\obj\Debug\net10.0\lab 6 opam #2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\obj\Debug\net10.0\lab 6 opam #2.AssemblyInfoInputs.cache
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\obj\Debug\net10.0\lab 6 opam #2.AssemblyInfo.cs
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\obj\Debug\net10.0\lab 6 opam #2.csproj.CoreCompileInputs.cache
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\obj\Debug\net10.0\lab 6 opam #2.sourcelink.json
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\obj\Debug\net10.0\lab 6 opam #2.dll
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\obj\Debug\net10.0\refint\lab 6 opam #2.dll
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\obj\Debug\net10.0\lab 6 opam #2.pdb
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\obj\Debug\net10.0\lab 6 opam #2.genruntimeconfig.cache
+C:\Users\kiril\OneDrive\Робочий стіл\lab 6 opam #2\obj\Debug\net10.0\ref\lab 6 opam #2.dll
